@@ -1,12 +1,10 @@
 # Intelligent Tool for Bug Report Classification
 
-This repository contains the codebase and experimental results for a University Coursework project in Automated Software Engineering. 
-
 ## Project Overview
 
-The primary aim of this project is to build and evaluate an "Intelligent Tool" capable of automatically classifying software bug reports. Specifically, the tool attempts to predict whether a GitHub bug report is "performance-related" (a critical, but minority class of bugs) or not, based solely on the natural language text within the bug's Title and Body.
+The aim of this project is to build and evaluate an "Intelligent Tool" capable of automatically classifying software bug reports. The tool attempts to predict whether a GitHub bug report is "performance-related" (a critical, but minority class of bugs) or not, based solely on the natural language text within the bug's Title and Body.
 
-To demonstrate the effectiveness of the proposed tool, the project compares two different Machine Learning pipelines across 5 distinct open-source datasets (`pytorch`, `tensorflow`, `keras`, `incubator-mxnet`, and `caffe`):
+The project compares two different Machine Learning pipelines across 5 distinct open-source datasets (`pytorch`, `tensorflow`, `keras`, `incubator-mxnet`, and `caffe`):
 
 1. **The Baseline Model**: A standard **Gaussian Naive Bayes** classifier using basic TF-IDF vectorization and simple string cleaning.
 2. **The Improved Solution**: A **Random Forest** classifier utilizing advanced Natural Language Processing (NLTK WordNet Lemmatization), expanded TF-IDF features, and specialized class-weighting (`balanced_subsample`) to handle the extreme class imbalance inherent in real-world bug tracking data.
