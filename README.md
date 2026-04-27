@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-The aim of this project is to build and evaluate an "Intelligent Tool" capable of automatically classifying software bug reports. The tool attempts to predict whether a GitHub bug report is "performance-related" (a critical, but minority class of bugs) or not, based solely on the natural language text within the bug's Title and Body.
+The aim of this project is to build and evaluate an "Intelligent Tool" capable of automatically classifying software bug reports. The tool attempts to predict whether a GitHub bug report is performance-related or not, based solely on the natural language text within the bug's Title and Body.
 
 The project compares two different Machine Learning pipelines across 5 distinct open-source datasets (`pytorch`, `tensorflow`, `keras`, `incubator-mxnet`, and `caffe`):
 
